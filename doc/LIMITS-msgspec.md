@@ -108,7 +108,7 @@ Upstream on 3.10+ evaluates such annotations natively and needs no extra
 package. On 3.8/3.9 the backport's test dependencies include
 `eval-type-backport`, so the test suite always exercises the working path.
 
-## 4. Summary of backport-specific runtime differences vs upstream v0.22.0
+## 4. Summary of backport-specific runtime differences vs upstream v0.23.0
 
 | Area | Upstream (>= 3.10) | Backport on 3.8 |
 | --- | --- | --- |
