@@ -46,7 +46,7 @@ Every link points straight at the wheel in its GitHub release and carries the re
 | ----------------- | ------------------------------------------------------------ | ------------------------------------------------------------ | -------------- |-----------------| ------ |
 | msgspec           | [msgspec/msgspec](https://github.com/msgspec/msgspec)        | [py38deps/msgspec](https://github.com/py38deps/msgspec)      | 0.23.0         | cp38~cp315t     | [LIMITS](doc/LIMITS-msgspec.md) |
 | zstandard         | [indygreg/python-zstandard](https://github.com/indygreg/python-zstandard) | [py38deps/python-zstandard](https://github.com/py38deps/python-zstandard) | 0.26.0         | cp38~cp315      |        |
-| hyperframe        | [python-hyper/hyperframe](https://github.com/python-hyper/hyperframe) | [py38deps/hyperframe](https://github.com/py38deps/hyperframe) | 6.1.0          | cp38+           |        |
+| hyperframe        | [python-hyper/hyperframe](https://github.com/python-hyper/hyperframe) | [py38deps/hyperframe](https://github.com/py38deps/hyperframe) | 6.2.1          | cp38+           |        |
 | hpack             | [python-hyper/hpack](https://github.com/python-hyper/hpack) | [py38deps/hpack](https://github.com/py38deps/hpack) | 4.2.0          | cp38+           |        |
 | h2                | [python-hyper/h2](https://github.com/python-hyper/h2) | [py38deps/h2](https://github.com/py38deps/h2) | 4.4.1          | cp38+           |        |
 | wsproto           | [python-hyper/wsproto](https://github.com/python-hyper/wsproto) | [py38deps/wsproto](https://github.com/py38deps/wsproto) | 1.3.2          | cp38+           |        |
