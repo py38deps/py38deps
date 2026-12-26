@@ -63,7 +63,7 @@ Every link points straight at the wheel in its GitHub release and carries the re
 | httpx2            | [pydantic/httpx2](https://github.com/pydantic/httpx2) | [py38deps/httpx2](https://github.com/py38deps/httpx2) | 2.18.1         | cp38+           | [LIMITS](doc/LIMITS-httpx2.md) |
 | httpcore2         | [pydantic/httpx2](https://github.com/pydantic/httpx2) | [py38deps/httpx2](https://github.com/py38deps/httpx2) | 2.18.1         | cp38+           | [LIMITS](doc/LIMITS-httpx2.md) |
 | markdown-it-py    | [executablebooks/markdown-it-py](https://github.com/executablebooks/markdown-it-py) | [py38deps/markdown-it-py](https://github.com/py38deps/markdown-it-py) | 4.4.0          | cp38+           |        |
-| Pygments          | [pygments/pygments](https://github.com/pygments/pygments) | [py38deps/pygments](https://github.com/py38deps/pygments) | 2.21.0         | cp38+           |        |
+| Pygments          | [pygments/pygments](https://github.com/pygments/pygments) | [py38deps/pygments](https://github.com/py38deps/pygments) | 2.21.1         | cp38+           |        |
 | rich              | [Textualize/rich](https://github.com/Textualize/rich) | [py38deps/rich](https://github.com/py38deps/rich) | 15.0.0         | cp38+           |        |
 | MarkupSafe        | [pallets/markupsafe](https://github.com/pallets/markupsafe) | [py38deps/markupsafe](https://github.com/py38deps/markupsafe) | 3.0.4          | cp38~cp315t     |        |
 | typing_extensions | [python/typing_extensions](https://github.com/python/typing_extensions) | [py38deps/typing_extensions](https://github.com/py38deps/typing_extensions) | 4.16.0         | cp38+           | [LIMITS](doc/LIMITS-typing_extensions.md) |
