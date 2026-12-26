@@ -73,6 +73,7 @@ Every link points straight at the wheel in its GitHub release and carries the re
 | propcache         | [aio-libs/propcache](https://github.com/aio-libs/propcache) | [py38deps/propcache](https://github.com/py38deps/propcache) | 0.5.4          | cp38~cp315t     |        |
 | multidict         | [aio-libs/multidict](https://github.com/aio-libs/multidict) | [py38deps/multidict](https://github.com/py38deps/multidict) | 7.3.0          | cp38~cp315t     | [LIMITS](doc/LIMITS-multidict.md) |
 | yarl              | [aio-libs/yarl](https://github.com/aio-libs/yarl) | [py38deps/yarl](https://github.com/py38deps/yarl) | 1.25.1         | cp38~cp315t     |        |
+| apkutils2         | [codeskyblue/apkutils2](https://github.com/codeskyblue/apkutils2) | [py38deps/apkutils2](https://github.com/py38deps/apkutils2) | 1.0.0          | cp38+           |        |
 
 ## Upstream tracking
 

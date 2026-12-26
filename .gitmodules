@@ -82,3 +82,6 @@
 [submodule "repo/yarl"]
 	path = repo/yarl
 	url = git@github.com:py38deps/yarl.git
+[submodule "repo/apkutils2"]
+	path = repo/apkutils2
+	url = git@github.com:py38deps/apkutils2.git
